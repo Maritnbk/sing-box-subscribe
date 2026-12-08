@@ -18,7 +18,7 @@
       "dashboard": {
         "enabled": true,
         "path": "dashboard",
-        "download_url": "https://github.bzmtk.cloudns.biz/https://github.com/Zephyruso/zashboard/releases/latest/download/dist.zip",
+        "download_url": "https://github.bktyy.dpdns.org/https://github.com/Zephyruso/zashboard/releases/latest/download/dist.zip",
         "http_client": "default",
         "update_interval": "1d"
       }
@@ -451,7 +451,7 @@
           "ChinaIP"
         ],
         "format": "binary",
-        "url": "https://github.bzmtk.cloudns.biz/https://raw.githubusercontent.com/Repcz/Tool/X/sing-box/Rules/{tag}.srs",
+        "url": "https://github.bktyy.dpdns.org/https://raw.githubusercontent.com/Repcz/Tool/X/sing-box/Rules/{tag}.srs",
 		"update_interval": "1d"
       }
     ]
