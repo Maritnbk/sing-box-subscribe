@@ -24,7 +24,7 @@ def parse(data):
     }
     if netquery.get('alpn'):
         node['tls']['alpn'] = netquery['alpn'].strip('{}').split(',')
-    if netquery.get('insecure') == '1' or netquery.get('allowInsecure') == '1':
+    if netquery.get('insecure') in ['1', 'true'] or netquery.get('allowInsecure') in ['1', 'true']:
         node['tls']['insecure'] = True
     if netquery.get('obfs') and netquery['obfs'] != 'none':
         node['obfs'] = netquery.get('obfs')
